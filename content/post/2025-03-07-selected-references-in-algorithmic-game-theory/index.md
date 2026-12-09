@@ -2,7 +2,7 @@
 title: Selected references in algorithmic game theory
 author: ''
 date: '2025-03-07'
-lastmod: '2026-10-17'
+lastmod: '2026-12-09'
 slug: selected-references-in-algorithmic-game-theory
 categories:
   - research
