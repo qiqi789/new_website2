@@ -505,6 +505,29 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 }
 </pre></td>
 </tr>
+<tr id="Bullinger2026" class="entry">
+	<td>Bullinger, M., Elkind, E. and Köck, K.</td>
+	<td>Fair and Efficient Investment in Public Transportation <p class="infolinks">[<a href="javascript:toggleInfo('Bullinger2026','abstract')">Abstract</a>] [<a href="javascript:toggleInfo('Bullinger2026','bibtex')">BibTeX</a>]</p></td>
+	<td>2026</td>
+	<td>&nbsp;</td>
+	<td>article</td>
+	<td><a href="https://doi.org/10.48550/ARXIV.2602.03687">DOI</a> &nbsp;</td>
+</tr>
+<tr id="abs_Bullinger2026" class="abstract noshow">
+	<td colspan="6"><b>Abstract</b>: We study a stylized model of infrastructure investment in public transportation. In our model, each agent travels between a pair of terminals in a network captured by a weighted graph, where edge weights represent distances. The central planner can reduce the travel time along a fixed number of edges, with the goal of maximizing the utilitarian or egalitarian welfare. When there is only one agent, we provide a polynomial-time algorithm that combines Dijkstra's algorithm with a dynamic program. We then demonstrate how to use this algorithm as a subroutine to solve the problem for two agents. Generalizing this idea, we present an XP algorithm parameterized by the number of agents n; however, our problem turns out to be W[1]-hard with respect to n. Nevertheless, we establish a fixed-parameter tractability result for the special case where all agents travel to a common hub. If the number of agents is variable, we obtain NP-completeness and inapproximability results. We discuss implications of our results for a related model of railway network design.</td>
+</tr>
+<tr id="bib_Bullinger2026" class="bibtex noshow">
+<td colspan="6"><b>BibTeX</b>:
+<pre>
+@article{Bullinger2026,
+  author = {Bullinger, Martin and Elkind, Edith and Köck, Kassian},
+  title = {Fair and Efficient Investment in Public Transportation},
+  publisher = {arXiv},
+  year = {2026},
+  doi = {https://doi.org/10.48550/ARXIV.2602.03687}
+}
+</pre></td>
+</tr>
 <tr id="Chugg2026" class="entry">
 	<td>Chugg, B., Jordan, M.I. and Ramdas, A.</td>
 	<td>Strategic Multi-Agent Resource Allocation via Statistical Contracts <p class="infolinks">[<a href="javascript:toggleInfo('Chugg2026','abstract')">Abstract</a>] [<a href="javascript:toggleInfo('Chugg2026','bibtex')">BibTeX</a>]</p></td>
@@ -537,7 +560,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 	<td><a href="https://doi.org/10.48550/ARXIV.2609.35803">DOI</a> &nbsp;</td>
 </tr>
 <tr id="abs_Deng2026" class="abstract noshow">
-	<td colspan="6"><b>Abstract</b>: We study single-agent combinatorial contracts under linear payments. Under a reward share α[0,1], an agent chooses a subset S of n hidden actions, generating reward f(S) at cost c(S), to maximize αf(S)-c(S), while the principal receives (1-α)f(S). For nonnegative additive rewards and monotone supermodular costs, Dütting et al. (SODA 2026) proved an exponential supply-query lower bound for exact optimization and left open whether a representation-independent approximation is possible. We resolve this question in a stronger form, removing all structural assumptions on the cost function: for nonnegative additive rewards, arbitrary normalized nonnegative set costs, and every varepsilon(0,1), we give a deterministic (1-)-approximation using O(n(n+1)/) supply queries, with query complexity independent of numerical bit lengths and breakpoint separation. More generally, the same guarantee and asymptotic query complexity hold for normalized monotone subadditive rewards and arbitrary normalized nonnegative costs under exact best-response and value-query access. The key idea is a cost-independent, reward-side scale certificate. The algorithm tries all singleton rewards as candidate anchors; one of them brackets the optimal retained share within a factor n^2. Geometric search and monotonicity of the induced response reward then yield the approximation without enumerating best-response breakpoints.</td>
+	<td colspan="6"><b>Abstract</b>: We study single-agent combinatorial contracts under linear payments. Under a reward share α&#8714;[0,1], an agent chooses a subset S of n hidden actions, generating reward f(S) at cost c(S), to maximize αf(S)-c(S), while the principal receives (1-α)f(S). For nonnegative additive rewards and monotone supermodular costs, Dütting et al. (SODA 2026) proved an exponential supply-query lower bound for exact optimization and left open whether a representation-independent approximation is possible. We resolve this question in a stronger form, removing all structural assumptions on the cost function: for nonnegative additive rewards, arbitrary normalized nonnegative set costs, and every varepsilon&#8714;(0,1), we give a deterministic (1-varepsilon)-approximation using O(nlog(n+1)/varepsilon) supply queries, with query complexity independent of numerical bit lengths and breakpoint separation. More generally, the same guarantee and asymptotic query complexity hold for normalized monotone subadditive rewards and arbitrary normalized nonnegative costs under exact best-response and value-query access. The key idea is a cost-independent, reward-side scale certificate. The algorithm tries all singleton rewards as candidate anchors; one of them brackets the optimal retained share within a factor n^2. Geometric search and monotonicity of the induced response reward then yield the approximation without enumerating best-response breakpoints.</td>
 </tr>
 <tr id="bib_Deng2026" class="bibtex noshow">
 <td colspan="6"><b>BibTeX</b>:
@@ -584,7 +607,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 	<td><a href="https://doi.org/10.48550/ARXIV.2610.19866">DOI</a> &nbsp;</td>
 </tr>
 <tr id="abs_Duetting2026a" class="abstract noshow">
-	<td colspan="6"><b>Abstract</b>: We resolve the problem of unweighted online stochastic matching with a known arrival law by establishing its optimal competitive ratio. For Poisson arrivals, we achieve 1-e/e^e0.8206, matching the upper bound of Chierichetti, Giacchini, Panconesi, and Vattani [ICALP 2025]. For exactly n i.i.d.&nbsp;arrivals, we obtain the same guarantee up to an additive O(n^-1/2) loss. Our key technical contribution is an exact correspondence between Poisson matching and exponential scheduling, preserving both online performance and the expected offline optimum. To prove the latter, we show that the distribution of the maximum of a random supermodular set function is determined by its joint distributions along chains of nested sets, a result of independent interest. This reduces the analysis to chains, where classical Poisson--exponential duality applies. The offline equivalence extends to arbitrary nonnegative edge weights. We then design a posterior allocation policy for exponential scheduling and use the correspondence to transfer its optimal competitive guarantee to online matching. Additionally, we show that the optimal competitive ratio under an unknown arrival law is strictly lower than 1-e/e^e, establishing a strict separation between the known and unknown arrival models.</td>
+	<td colspan="6"><b>Abstract</b>: We resolve the problem of unweighted online stochastic matching with a known arrival law by establishing its optimal competitive ratio. For Poisson arrivals, we achieve 1-e/e^e&ap;0.8206, matching the upper bound of Chierichetti, Giacchini, Panconesi, and Vattani [ICALP 2025]. For exactly n i.i.d.&nbsp;arrivals, we obtain the same guarantee up to an additive O(n^-1/2) loss. Our key technical contribution is an exact correspondence between Poisson matching and exponential scheduling, preserving both online performance and the expected offline optimum. To prove the latter, we show that the distribution of the maximum of a random supermodular set function is determined by its joint distributions along chains of nested sets, a result of independent interest. This reduces the analysis to chains, where classical Poisson--exponential duality applies. The offline equivalence extends to arbitrary nonnegative edge weights. We then design a posterior allocation policy for exponential scheduling and use the correspondence to transfer its optimal competitive guarantee to online matching. Additionally, we show that the optimal competitive ratio under an unknown arrival law is strictly lower than 1-e/e^e, establishing a strict separation between the known and unknown arrival models.</td>
 </tr>
 <tr id="bib_Duetting2026a" class="bibtex noshow">
 <td colspan="6"><b>BibTeX</b>:
@@ -648,6 +671,52 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 }
 </pre></td>
 </tr>
+<tr id="Elkind2026" class="entry">
+	<td>Elkind, E., Han, Q. and Xia, L.</td>
+	<td>Shortlisting: a Principled Approach <p class="infolinks">[<a href="javascript:toggleInfo('Elkind2026','abstract')">Abstract</a>] [<a href="javascript:toggleInfo('Elkind2026','bibtex')">BibTeX</a>]</p></td>
+	<td>2026</td>
+	<td>&nbsp;</td>
+	<td>article</td>
+	<td><a href="https://doi.org/10.48550/ARXIV.2601.21277">DOI</a> &nbsp;</td>
+</tr>
+<tr id="abs_Elkind2026" class="abstract noshow">
+	<td colspan="6"><b>Abstract</b>: Shortlisting is the process of selecting a subset of alternatives from a larger pool for further consideration or final decision-making. It is widely applied in social choice and multi-agent system scenarios. The growing demand for participatory decision-making and the continuously expanding space of candidates create an urgent need for efficient and fair shortlisting procedures. However, little principled study has been done on this problem. This blue-sky paper aims to highlight the overlooked significance of shortlisting, distinguish it from related problems, provide initial thoughts, and, more importantly, serve as a call to arms. We envision that principled shortlisting can reduce cognitive burden, enable fair collective decisions, encourage broader participation, and ultimately build trust in democratic systems.</td>
+</tr>
+<tr id="bib_Elkind2026" class="bibtex noshow">
+<td colspan="6"><b>BibTeX</b>:
+<pre>
+@article{Elkind2026,
+  author = {Elkind, Edith and Han, Qishen and Xia, Lirong},
+  title = {Shortlisting: a Principled Approach},
+  publisher = {arXiv},
+  year = {2026},
+  doi = {https://doi.org/10.48550/ARXIV.2601.21277}
+}
+</pre></td>
+</tr>
+<tr id="Ezra2026" class="entry">
+	<td>Ezra, T., Feldman, M., Molina, M. and Schlesinger, M.</td>
+	<td>Sources of Complexity in Multi-Agent Combinatorial Contracts <p class="infolinks">[<a href="javascript:toggleInfo('Ezra2026','abstract')">Abstract</a>] [<a href="javascript:toggleInfo('Ezra2026','bibtex')">BibTeX</a>]</p></td>
+	<td>2026</td>
+	<td>&nbsp;</td>
+	<td>article</td>
+	<td><a href="https://doi.org/10.48550/ARXIV.2611.41397">DOI</a> &nbsp;</td>
+</tr>
+<tr id="abs_Ezra2026" class="abstract noshow">
+	<td colspan="6"><b>Abstract</b>: We study the computational complexity of multi-agent combinatorial contracts, where a principal incentivizes a team of agents to undertake hidden, costly actions. While optimal contracts can be computed efficiently for several important classes of reward functions in the single-agent setting, the corresponding multi-agent problems are computationally intractable. Existing hardness results, however, rely on a growing number of agents, leaving open whether the difficulty persists for small teams and, more fundamentally, what drives the complexity of multi-agent contract design. To isolate the sources of complexity, we introduce the critical contracts framework, a multidimensional generalization of the critical points framework for single-agent contracts. This framework reveals three distinct computational challenges: bounding the number of critical contracts, searching over them, and selecting a principal-optimal equilibrium among the potentially many equilibria induced by a given contract. Our results demonstrate that each of these three challenges can be the sole source of computational hardness, even with only two agents: for each challenge, we identify a prominent class of reward functions, capturing either substitutability or complementarity among actions, for which that challenge is hard while the other two remain tractable. Thus, the source of computational hardness depends fundamentally on the structure of the reward function, revealing that even with just two agents, strategic interactions can make optimal contract design computationally intractable in fundamentally different ways. Complementing these hardness results, we obtain a tight O(n)-approximation for subadditive rewards.</td>
+</tr>
+<tr id="bib_Ezra2026" class="bibtex noshow">
+<td colspan="6"><b>BibTeX</b>:
+<pre>
+@article{Ezra2026,
+  author = {Ezra, Tomer and Feldman, Michal and Molina, Mathieu and Schlesinger, Maya},
+  title = {Sources of Complexity in Multi-Agent Combinatorial Contracts},
+  publisher = {arXiv},
+  year = {2026},
+  doi = {https://doi.org/10.48550/ARXIV.2611.41397}
+}
+</pre></td>
+</tr>
 <tr id="Feldman" class="entry">
 	<td>Feldman, M.</td>
 	<td>Combinatorial Contract Design: Recent Progress and Emerging Frontiers <p class="infolinks">[<a href="javascript:toggleInfo('Feldman','abstract')">Abstract</a>] [<a href="javascript:toggleInfo('Feldman','bibtex')">BibTeX</a>]</p></td>
@@ -670,6 +739,50 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
   pages = {297-318},
   url = {https://epubs.siam.org/doi/abs/10.1137/25M1805588},
   doi = {https://doi.org/10.1137/25M1805588}
+}
+</pre></td>
+</tr>
+<tr id="Feldman2026" class="entry">
+	<td>Feldman, M., Gkatzelis, V., Rosner, S. and Talgam-Cohen, I.</td>
+	<td>Sequential Contract Design for Budgeted Crowdsourcing <p class="infolinks">[<a href="javascript:toggleInfo('Feldman2026','abstract')">Abstract</a>] [<a href="javascript:toggleInfo('Feldman2026','bibtex')">BibTeX</a>]</p></td>
+	<td>2026</td>
+	<td>&nbsp;</td>
+	<td>article</td>
+	<td>&nbsp;</td>
+</tr>
+<tr id="abs_Feldman2026" class="abstract noshow">
+	<td colspan="6"><b>Abstract</b>: A principal wishes to crowdsource a collection of tasks under a fixed compensation budget. The quality of a task's outcome is stochastic and depends on the worker's effort level. Since this effort is unobservable, the principal offers contracts to workers specifying their compensation for each possible outcome. The principal offers these contracts sequentially, using previously observed outcomes and payments to decide whom to approach next and what contract to offer. The objective is to maximize the expected value of the work produced while ensuring that total payments never exceed the budget, regardless of the realized outcomes. Contract design must therefore account both for a worker's incentives and for the budget available to incentivize others. For valuations that are additive across tasks, we characterize how the approximability of the optimal adaptive policy depends on the numbers of workers, effort levels, and outcomes. Polynomial-time constant-factor approximation is possible whenever the number of workers, effort levels per worker, or outcomes per task is constant, but impossible in general when all three are unrestricted, unless P=NP. We obtain tight guarantees for every fixed number of workers, establish computational hardness even in restricted settings, and obtain exact algorithms and approximation schemes in more structured settings. We also investigate simple contract structures, demonstrating both the benefits of adapting contracts to previous outcomes and the limitations of local contract rules, while identifying conditions under which a local policy achieves a constant-factor guarantee. Finally, we extend our analysis beyond additive valuations, obtaining constant-factor approximations for monotone submodular valuations with binary outcomes, including guarantees against a stronger full-knowledge benchmark under additional assumptions.</td>
+</tr>
+<tr id="bib_Feldman2026" class="bibtex noshow">
+<td colspan="6"><b>BibTeX</b>:
+<pre>
+@article{Feldman2026,
+  author = {Michal Feldman and Vasilis Gkatzelis and Shaul Rosner and Inbal Talgam-Cohen},
+  title = {Sequential Contract Design for Budgeted Crowdsourcing},
+  year = {2026}
+}
+</pre></td>
+</tr>
+<tr id="Feldman2026a" class="entry">
+	<td>Feldman, M. and Nissan, Y.</td>
+	<td>Pairwise Maximin Share and Its Epistemic Relaxation: Improved Approximations and Impossibilities <p class="infolinks">[<a href="javascript:toggleInfo('Feldman2026a','abstract')">Abstract</a>] [<a href="javascript:toggleInfo('Feldman2026a','bibtex')">BibTeX</a>]</p></td>
+	<td>2026</td>
+	<td>&nbsp;</td>
+	<td>article</td>
+	<td><a href="https://doi.org/10.48550/ARXIV.2612.06515">DOI</a> &nbsp;</td>
+</tr>
+<tr id="abs_Feldman2026a" class="abstract noshow">
+	<td colspan="6"><b>Abstract</b>: We study the pairwise maximin share (PMMS) fairness notion for the allocation of indivisible goods among agents with additive valuations, together with its epistemic relaxation, epistemic PMMS (EPMMS). Prior work showed that 4/5-PMMS allocations exist when agents share an identical ranking of the goods, and, via a reduction to identical rankings, that 4/5-EPMMS allocations exist for general additive valuations. We improve both guarantees and add new impossibility results. For general additive valuations, we show that EPMMS allocations exist up to a factor of 2(2-1)&ap; 0.8284. Our proof uses an approximate lone-divider approach and a no-regret lemma for which this factor is tight. Under identical rankings, we give a polynomial-time variant of multiplicative envy-cycle elimination that simultaneously approximates PMMS and envy-freeness up to any good (EFX), with factors of approximately 0.8091 and 0.9436, respectively. The reduction to identical rankings yields the same simultaneous approximation factors for EPMMS and epistemic EFX in polynomial time for general additive valuations. We also show that PMMS allocations need not exist even for three agents with the same strict ranking of the goods. Moreover, we use an instance with two valuation types to improve the upper bound on the PMMS approximation factor for general additive valuations from 78/79 &ap; 0.98734 to (79-5)/4&ap; 0.97205.</td>
+</tr>
+<tr id="bib_Feldman2026a" class="bibtex noshow">
+<td colspan="6"><b>BibTeX</b>:
+<pre>
+@article{Feldman2026a,
+  author = {Feldman, Michal and Nissan, Yael},
+  title = {Pairwise Maximin Share and Its Epistemic Relaxation: Improved Approximations and Impossibilities},
+  publisher = {arXiv},
+  year = {2026},
+  doi = {https://doi.org/10.48550/ARXIV.2612.06515}
 }
 </pre></td>
 </tr>
@@ -941,7 +1054,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 	<td><a href="https://doi.org/10.48550/ARXIV.2502.09377">DOI</a> &nbsp;</td>
 </tr>
 <tr id="abs_Akrami2025" class="abstract noshow">
-	<td colspan="6"><b>Abstract</b>: We introduce and formalize the notion of resource augmentation for maximin share (MMS) fairness for the allocation of indivisible goods. Given an instance with n agents and m goods, we ask how many copies of the goods should be added in order to guarantee that each agent receives at least their original MMS value, or a meaningful approximation thereof. For general monotone valuations, we establish a tight bound: an exact MMS allocation can be guaranteed using at most Θ(m/e) total copies, and this bound is tight even for XOS valuations. We further show that it is unavoidable to duplicate some goods Ω(ln m / ln ln m) times, and provide matching upper bounds. For additive valuations, we show that at most minn-2,\lfloor\frac{m}{3}\rfloor(1+o(1))\ distinct copies suffice. This separates additive valuations from submodular valuations, for which we show that n-1 copies may be necessary. We also study approximate MMS guarantees for additive valuations and establish new tradeoffs between the number of copies needed and the approximation guaratee. In particular, we prove that n/2&rfloor; copies suffice to guarantee a 6/7-approximation to the original MMS, and n/3&rfloor; copies suffice for a 4/5-approximation. Both results improve upon the best-known approximation guarantees for additive valuations in the absence of copies. Finally, we relate MMS with copies to the relaxed notion of 1-out-of-d MMS, showing that improvements in either framework translate directly to the other. In particular, we establish the first impossibility results for 1-out-of-d MMS. Our results highlight the power and limits of resource augmentation for achieving MMS fairness.</td>
+	<td colspan="6"><b>Abstract</b>: We introduce and formalize the notion of resource augmentation for maximin share (MMS) fairness for the allocation of indivisible goods. Given an instance with n agents and m goods, we ask how many copies of the goods should be added in order to guarantee that each agent receives at least their original MMS value, or a meaningful approximation thereof. For general monotone valuations, we establish a tight bound: an exact MMS allocation can be guaranteed using at most Θ(m/e) total copies, and this bound is tight even for XOS valuations. We further show that it is unavoidable to duplicate some goods Ω(ln m / ln ln m) times, and provide matching upper bounds. For additive valuations, we show that at most min{n-2,&lfloor;m3&rfloor;(1+o(1))} distinct copies suffice. This separates additive valuations from submodular valuations, for which we show that n-1 copies may be necessary. We also study approximate MMS guarantees for additive valuations and establish new tradeoffs between the number of copies needed and the approximation guaratee. In particular, we prove that n/2&rfloor; copies suffice to guarantee a 6/7-approximation to the original MMS, and n/3&rfloor; copies suffice for a 4/5-approximation. Both results improve upon the best-known approximation guarantees for additive valuations in the absence of copies. Finally, we relate MMS with copies to the relaxed notion of 1-out-of-d MMS, showing that improvements in either framework translate directly to the other. In particular, we establish the first impossibility results for 1-out-of-d MMS. Our results highlight the power and limits of resource augmentation for achieving MMS fairness.</td>
 </tr>
 <tr id="bib_Akrami2025" class="bibtex noshow">
 <td colspan="6"><b>BibTeX</b>:
@@ -1514,7 +1627,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 	<td>&nbsp;</td>
 </tr>
 <tr id="abs_Hao2024" class="abstract noshow">
-	<td colspan="6"><b>Abstract</b>: Congestion games allow to model competitive resource sharing in various distributed systems. Pure Nash equilibria, that are stable outcomes of a game, could be far from being socially optimal. Our goal is to identify combinatorial structures that limit the inefficiency of equilibria. This question has been mainly investigated for congestion games defined over networks. Instead, we focus on symmetric matroid congestion games, where the strategies of every player are the bases of a given matroid. We derive new upper bounds on the Price of Anarchy (PoA) of congestion games defined over k-uniform matroids and paving matroids with delay functions in class &dollar;&dollar;backslashmathcal D&dollar;&dollar;D. For both affine and polynomial delay functions, our bounds indicate that the inefficiency of pure Nash equilibria is limited by these combinatorial structures.</td>
+	<td colspan="6"><b>Abstract</b>: Congestion games allow to model competitive resource sharing in various distributed systems. Pure Nash equilibria, that are stable outcomes of a game, could be far from being socially optimal. Our goal is to identify combinatorial structures that limit the inefficiency of equilibria. This question has been mainly investigated for congestion games defined over networks. Instead, we focus on symmetric matroid congestion games, where the strategies of every player are the bases of a given matroid. We derive new upper bounds on the Price of Anarchy (PoA) of congestion games defined over k-uniform matroids and paving matroids with delay functions in class &dollar;&dollar;backslashmathcal {D}&dollar;&dollar;D. For both affine and polynomial delay functions, our bounds indicate that the inefficiency of pure Nash equilibria is limited by these combinatorial structures.</td>
 </tr>
 <tr id="bib_Hao2024" class="bibtex noshow">
 <td colspan="6"><b>BibTeX</b>:
@@ -2180,7 +2293,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 	<td>Echenique, F., Immorlica, N. and Vazirani, V.V.</td>
 	<td>Online and matching-based market design <p class="infolinks">[<a href="javascript:toggleInfo('Echenique2023','abstract')">Abstract</a>] [<a href="javascript:toggleInfo('Echenique2023','bibtex')">BibTeX</a>]</p></td>
 	<td>2023</td>
-	<td>, pp. 1 online resource (xxii, 697 pages)&nbsp;</td>
+	<td>&nbsp;</td>
 	<td>book</td>
 	<td><a href="https://doi.org/10.1017/9781108937535">DOI</a> <a href="https://yale.idm.oclc.org/login?URL=https://doi.org/10.1017/9781108937535">URL</a>&nbsp;</td>
 </tr>
@@ -2330,7 +2443,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 	<td><a href="https://doi.org/10.1145/3613452">DOI</a> <a href="https://doi.org/10.1145/3613452">URL</a>&nbsp;</td>
 </tr>
 <tr id="abs_Garg2023b" class="abstract noshow">
-	<td colspan="6"><b>Abstract</b>: We study the problem of approximating maximum Nash social welfare (NSW) when allocating m indivisible items among n asymmetric agents with submodular valuations. The NSW is a well-established notion of fairness and efficiency, defined as the weighted geometric mean of agents’ valuations. For special cases of the problem with symmetric agents and additive(-like) valuation functions, approximation algorithms have been designed using approaches customized for these specific settings, and they fail to extend to more general settings. Hence, no approximation algorithm with a factor independent of m was known either for asymmetric agents with additive valuations or for symmetric agents beyond additive(-like) valuations before this work.In this article, we extend our understanding of the NSW problem to far more general settings. Our main contribution is two approximation algorithms for asymmetric agents with additive and submodular valuations. Both algorithms are simple to understand and involve non-trivial modifications of a greedy repeated matchings approach. Allocations of high-valued items are done separately by un-matching certain items and re-matching them by different processes in both algorithms. We show that these approaches achieve approximation factors of O(n) and O(n log n) for additive and submodular cases, independent of the number of items. For additive valuations, our algorithm outputs an allocation that also achieves the fairness property of envy-free up to one item (EF1).Furthermore, we show that the NSW problem under submodular valuations is strictly harder than all currently known settings with an  (\mathrm{e}e-1)  factor of the hardness of approximation, even for constantly many agents. For this case, we provide a different approximation algorithm that achieves a factor of  (\mathrm{e}e-1) , hence resolving it completely.</td>
+	<td colspan="6"><b>Abstract</b>: We study the problem of approximating maximum Nash social welfare (NSW) when allocating m indivisible items among n asymmetric agents with submodular valuations. The NSW is a well-established notion of fairness and efficiency, defined as the weighted geometric mean of agents’ valuations. For special cases of the problem with symmetric agents and additive(-like) valuation functions, approximation algorithms have been designed using approaches customized for these specific settings, and they fail to extend to more general settings. Hence, no approximation algorithm with a factor independent of m was known either for asymmetric agents with additive valuations or for symmetric agents beyond additive(-like) valuations before this work.In this article, we extend our understanding of the NSW problem to far more general settings. Our main contribution is two approximation algorithms for asymmetric agents with additive and submodular valuations. Both algorithms are simple to understand and involve non-trivial modifications of a greedy repeated matchings approach. Allocations of high-valued items are done separately by un-matching certain items and re-matching them by different processes in both algorithms. We show that these approaches achieve approximation factors of O(n) and O(n log n) for additive and submodular cases, independent of the number of items. For additive valuations, our algorithm outputs an allocation that also achieves the fairness property of envy-free up to one item (EF1).Furthermore, we show that the NSW problem under submodular valuations is strictly harder than all currently known settings with an  &lpar;ee-1&rpar;  factor of the hardness of approximation, even for constantly many agents. For this case, we provide a different approximation algorithm that achieves a factor of  &lpar;ee-1&rpar; , hence resolving it completely.</td>
 </tr>
 <tr id="bib_Garg2023b" class="bibtex noshow">
 <td colspan="6"><b>BibTeX</b>:
@@ -2942,7 +3055,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 	<td><a href="https://doi.org/10.1109/FOCS54457.2022.00031">DOI</a> &nbsp;</td>
 </tr>
 <tr id="abs_Brown2022a" class="abstract noshow">
-	<td colspan="6"><b>Abstract</b>: Determinant maximization problem gives a general framework that models problems arising in as diverse fields as statistics [1], convex geometry [2], fair allocations [3], combinatorics [4], spectral graph theory [5], network design, and random processes [6]. In an instance of a determinant maximization problem, we are given a collection of vectors U=v_{1},\cdots,\ v_{n}\&sub; &reals;^d, and a goal is to pick a subset S&sube; U of given vectors to maximize the determinant of the matrix displaystyle _i&#8714; Sv_iv_i^T. Often, the set S of picked vectors must satisfy additional combinatorial constraints such as cardinality constraint (|S|&le; k) or matroid constraint (S is a basis of a matroid defined on the vectors). In this paper, we give a polynomial-time deterministic algorithm that returns a r^O(r)-approximation for any matroid of rank r &le; d. This improves previous results that give e^O(r^2)-approximation algorithms relying on e^O(r)-approximate estimation algorithms [4], [7] –[9] for any r&le;d. All previous results use convex relaxations and their relationship to stable polynomials and strongly log-concave polynomials or non-convex relaxations for the problem [10]. In contrast, our algorithm builds on combinatorial algorithms for matroid intersection, which iteratively improve any solution by finding an alternating negative cycle in the exchange graph defined by the matroids. While the (.) function is not linear, we show that taking appropriate linear approximations at each iteration suffice to give the improved approximation algorithm.</td>
+	<td colspan="6"><b>Abstract</b>: Determinant maximization problem gives a general framework that models problems arising in as diverse fields as statistics [1], convex geometry [2], fair allocations [3], combinatorics [4], spectral graph theory [5], network design, and random processes [6]. In an instance of a determinant maximization problem, we are given a collection of vectors U={v_1,&cdots;, v_n}&sub; &reals;^d, and a goal is to pick a subset S&sube; U of given vectors to maximize the determinant of the matrix displaystyle &sum;_i&#8714; Sv_iv_i^T. Often, the set S of picked vectors must satisfy additional combinatorial constraints such as cardinality constraint (|S|&le; k) or matroid constraint (S is a basis of a matroid defined on the vectors). In this paper, we give a polynomial-time deterministic algorithm that returns a r^O(r)-approximation for any matroid of rank r &le; d. This improves previous results that give e^O(r^2)-approximation algorithms relying on e^O(r)-approximate estimation algorithms [4], [7] –[9] for any r&le;d. All previous results use convex relaxations and their relationship to stable polynomials and strongly log-concave polynomials or non-convex relaxations for the problem [10]. In contrast, our algorithm builds on combinatorial algorithms for matroid intersection, which iteratively improve any solution by finding an alternating negative cycle in the exchange graph defined by the matroids. While the det(.) function is not linear, we show that taking appropriate linear approximations at each iteration suffice to give the improved approximation algorithm.</td>
 </tr>
 <tr id="bib_Brown2022a" class="bibtex noshow">
 <td colspan="6"><b>BibTeX</b>:
@@ -3578,7 +3691,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 	<td><a href="https://doi.org/10.1007/978-3-662-59204-5_7">DOI</a> <a href="https://doi.org/10.1007/978-3-662-59204-5_7">URL</a>&nbsp;</td>
 </tr>
 <tr id="abs_Feige2019" class="abstract noshow">
-	<td colspan="6"><b>Abstract</b>: We study the online bipartite matching problem, introduced by Karp, Vazirani and Vazirani [1990]. For bipartite graphs with matchings of size n, it is known that the Ranking randomized algorithm matches at least &dollar;&dollar;(1 - backslashfrac1e)n&dollar;&dollar; edges in expectation. It is also known that no online algorithm matches more than &dollar;&dollar;(1 - backslashfrac1e)n + O(1)&dollar;&dollar; edges in expectation, when the input is chosen from a certain distribution that we refer to as &dollar;&dollar;D_n&dollar;&dollar;. This upper bound also applies to fractional matchings. We review the known proofs for this last statement. In passing we observe that the O(1) additive term (in the upper bound for fractional matching) is &dollar;&dollar;backslashfrac12 - backslashfrac12e + O(backslashfrac1n)&dollar;&dollar;, and that this term is tight: the online algorithm known as Balance indeed produces a fractional matching of this size. We provide a new proof that exactly characterizes the expected cardinality of the (integral) matching produced by Ranking when the input graph comes from the support of &dollar;&dollar;D_n&dollar;&dollar;. This expectation turns out to be &dollar;&dollar;(1 - backslashfrac1e)n + 1 - backslashfrac2e + O(backslashfrac1n!)&dollar;&dollar;, and serves as an upper bound on the performance ratio of any online (integral) matching algorithm.</td>
+	<td colspan="6"><b>Abstract</b>: We study the online bipartite matching problem, introduced by Karp, Vazirani and Vazirani [1990]. For bipartite graphs with matchings of size n, it is known that the Ranking randomized algorithm matches at least &dollar;&dollar;(1 - backslashfrac{1}{e})n&dollar;&dollar; edges in expectation. It is also known that no online algorithm matches more than &dollar;&dollar;(1 - backslashfrac{1}{e})n + O(1)&dollar;&dollar; edges in expectation, when the input is chosen from a certain distribution that we refer to as &dollar;&dollar;D_n&dollar;&dollar;. This upper bound also applies to fractional matchings. We review the known proofs for this last statement. In passing we observe that the O(1) additive term (in the upper bound for fractional matching) is &dollar;&dollar;backslashfrac{1}{2} - backslashfrac{1}{2e} + O(backslashfrac{1}{n})&dollar;&dollar;, and that this term is tight: the online algorithm known as Balance indeed produces a fractional matching of this size. We provide a new proof that exactly characterizes the expected cardinality of the (integral) matching produced by Ranking when the input graph comes from the support of &dollar;&dollar;D_n&dollar;&dollar;. This expectation turns out to be &dollar;&dollar;(1 - backslashfrac{1}{e})n + 1 - backslashfrac{2}{e} + O(backslashfrac{1}{n!})&dollar;&dollar;, and serves as an upper bound on the performance ratio of any online (integral) matching algorithm.</td>
 </tr>
 <tr id="bib_Feige2019" class="bibtex noshow">
 <td colspan="6"><b>BibTeX</b>:
@@ -3625,7 +3738,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 	<td>Lovász, L.</td>
 	<td>Graphs and geometry <p class="infolinks">[<a href="javascript:toggleInfo('Lovasz2019','bibtex')">BibTeX</a>]</p></td>
 	<td>2019</td>
-	<td>, pp. x, 444 pages&nbsp;</td>
+	<td>&nbsp;</td>
 	<td>book</td>
 	<td>&nbsp;</td>
 </tr>
@@ -3966,7 +4079,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 	<td>Alon, N. and Spencer, J.H.</td>
 	<td>The probabilistic method <p class="infolinks">[<a href="javascript:toggleInfo('Alon2016','bibtex')">BibTeX</a>]</p></td>
 	<td>2016</td>
-	<td>, pp. xiv, 375 pages&nbsp;</td>
+	<td>&nbsp;</td>
 	<td>book</td>
 	<td>&nbsp;</td>
 </tr>
@@ -4450,7 +4563,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 	<td>Lovász, L. and Plummer, M.D.</td>
 	<td>Matching theory <p class="infolinks">[<a href="javascript:toggleInfo('Lovasz1986','bibtex')">BibTeX</a>]</p></td>
 	<td>1986</td>
-	<td>, pp. xxxiii, 544 p.&nbsp;</td>
+	<td>&nbsp;</td>
 	<td>book</td>
 	<td>&nbsp;</td>
 </tr>
@@ -4470,7 +4583,7 @@ p.infolinks { margin: 0.3em 0em 0em 0em; padding: 0px; }
 </tbody>
 </table>
 <footer>
- <small>Created by <a href="https://www.jabref.org">JabRef</a> on 2026/12/09.</small>
+ <small>Created by <a href="https://www.jabref.org">JabRef</a> on 2026/12/29.</small>
 </footer>
 <!-- file generated by JabRef -->
 </body>
